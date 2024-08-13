@@ -9,7 +9,7 @@ log = getLogger(__name__)
 
 
 class ExampleTestPlugin(Plugin):
-    @oncommand()
+    @oncommand(defaults=True)
     async def cmd_hello(self, ctx: CommandContext):
         """
         {command}hello
@@ -26,16 +26,18 @@ from dncore.command import oncommand, CommandContext
 ```
 
 ---
-asyncメソッドで`@oncommand`デコレーションを使うことで、そのメソッドをコマンドのハンドラとして宣言します
+asyncメソッドで`@oncommand`デコレーションを使うことで、そのメソッドをコマンドのハンドラとして宣言します<br>
 ```py
-@oncommand()
+@oncommand(defaults=True)
 ```
+> [!NOTE]
+> `defaults` が `True` に設定されているので、デフォルト状態で誰でもこのコマンドを実行できます。
 
 > [!NOTE]
 > [oncommandメソッド](../blob/develop/dncore/command/handler.py#L19)には、コマンド登録に関する設定ができます。
 > - コマンド名 `name=`
 > - 別名リスト `aliases=`
-> - 実行できる人 `defaults=` など
+> - 初期状態で実行できる人 `defaults=` など
 
 ---
 コマンドの説明と処理の部分です。
