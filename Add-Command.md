@@ -60,3 +60,4 @@ async def cmd_hello(self, ctx: CommandContext):
 ## その他
 - コマンドの設定は `config/commands.yml` に保存されます。
 - - 設定ファイルを直接編集することもできますが、通常はCommandConfiguratorプラグインを使うことを推奨します
+- スラッシュコマンドには対応していません。拡張プラグインにて対応予定です。
