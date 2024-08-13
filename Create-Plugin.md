@@ -51,6 +51,20 @@ dncore/extensions/
 > version: 1.0.0
 > # メインクラス
 > main: exampletest.main.ExampleTestPlugin
+> # プラグインの簡単な説明
+> description: "サンプル用のプラグイン"
+> # 必要なdnCoreバージョン
+> dncore: 6.0.0
+> # 作成者
+> authors: [ Necnion8 ]
+> # 依存プラグイン
+> depends: [ ]
+> # 必要なライブラリ (pip名)
+> libraries: [ ]
+> # プラグインの更新履歴
+> changelog:
+>   "1.0.0": |-
+>     初めてのプラグイン
 > ```
 
 ## Step 3
