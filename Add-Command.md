@@ -32,7 +32,7 @@ asyncメソッドで`@oncommand`デコレーションを使うことで、その
 ```
 
 > [!NOTE]
-> [oncommandメソッド](../develop/dncore/command/handler.py#L19)には、コマンド登録に関する設定ができます。
+> [oncommandメソッド](../blob/develop/dncore/command/handler.py#L19)には、コマンド登録に関する設定ができます。
 > - コマンド名 `name=`
 > - 別名リスト `aliases=`
 > - 実行できる人 `defaults=` など
@@ -49,7 +49,7 @@ async def cmd_hello(self, ctx: CommandContext):
 ```
 
 > [!NOTE]
-> [CommandContextクラス](../develop/dncore/command/handler.py#L130)には、コマンド実行に関する情報が含まれています。
+> [CommandContextクラス](../blob/develop/dncore/command/handler.py#L130)には、コマンド実行に関する情報が含まれています。
 > - コマンド接頭辞 `.prefix`
 > - コマンドの引数 `.args`
 > - 実行者 `.author`
