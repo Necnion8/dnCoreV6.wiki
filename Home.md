@@ -7,5 +7,5 @@ Necnion8が運用している音楽ボットのベースシステムとして開
 - コマンド機能 (スラッシュコマンドではない)
 - コメント付きConfig機能
 <br>
-dnCoreV6 は Discord ライブラリである discord.py に依存しています。<br>
+dnCoreV6 は Discord ライブラリである [discord.py](https://github.com/Rapptz/discord.py) に依存しています。<br>
 discord.py の Cog を使わず、素の discord.Client() に使い慣れている人には向いています。<br>
