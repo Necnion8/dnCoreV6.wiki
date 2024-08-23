@@ -1,7 +1,6 @@
-# No Connect Discord
 起動時にDiscordに接続しないようにするには、設定の以下を変更してください。
 
-> config/config.yml
+> ./config/config.yml
 
 ```yml
 discord:
