@@ -1,13 +1,15 @@
 ## dnCore とは
-Necnion8が運用している音楽ボットのベースシステムとして開発<br>
-<br>
-主な特徴は以下の通り
-- プラグインファイル(.dcp)による機能の拡張
-- イベント機能 (Bukkit API っぽい)
-- コマンド機能 (スラッシュコマンドではない)
-- コメント付きConfig機能
-<br>
-dnCoreV6 は Discord ライブラリである discord.py に依存しています。<br>
-discord.py の Cog を使わず、素の discord.Client() に使い慣れている人には向いています。<br>
-<br>
-対応プラグインは [dncore-plugin](https://github.com/topics/dncore-plugin) から探せます。
+Necnion8の音楽ボット用ベースシステムとして開発
+
+#### 機能
+- プラグインファイル(.dcp)による拡張機能
+- イベント処理 (Bukkit API っぽい)
+- コマンド管理 (スラッシュコマンドではない)
+- コメント付きConfig操作
+
+#### どんな人向け？
+dnCoreV6 は Discord ライブラリである discord.py に依存しています。\
+discord.py Cog ではなく、素の `discord.Client()` を使う開発に慣れている人
+
+#### 対応プラグイン
+GitHubトピック [dncore-plugin](https://github.com/topics/dncore-plugin) から探せます。
