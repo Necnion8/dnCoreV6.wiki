@@ -9,3 +9,5 @@ Necnion8が運用している音楽ボットのベースシステムとして開
 <br>
 dnCoreV6 は Discord ライブラリである discord.py に依存しています。<br>
 discord.py の Cog を使わず、素の discord.Client() に使い慣れている人には向いています。<br>
+<br>
+対応プラグインは [dncore-plugin トピック](https://github.com/topics/dncore-plugin) から探せます。
